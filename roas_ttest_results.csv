@@ -1,0 +1,16 @@
+Channel A,Channel B,Mean ROAS A,Mean ROAS B,Difference,% Difference,t-stat,p-value,Cohen's d,Effect Size,Significant (α=0.05),significant_bonferroni,p_value_fdr,significant_fdr
+Email,Facebook,4.9965,5.0187,0.0222,0.445,-1.6465,0.09965622447588621,0.0128,negligible,False,False,0.37371084178457326,False
+Email,Google Ads,4.9965,5.0031,0.0067,0.133,-0.4963,0.6197060839831966,0.0038,negligible,False,False,0.7746326049789958,False
+Email,Instagram,4.9965,4.9887,-0.0078,-0.156,0.579,0.5625584549334299,-0.0045,negligible,False,False,0.7671251658183135,False
+Email,Website,4.9965,5.0142,0.0177,0.354,-1.3209,0.1865306609145751,0.0102,negligible,False,False,0.46632665228643777,False
+Email,YouTube,4.9965,4.9938,-0.0027,-0.055,0.2038,0.8385376370034001,-0.0016,negligible,False,False,0.8385376370034001,False
+Facebook,Google Ads,5.0187,5.0031,-0.0156,-0.31,1.1534,0.24874419436779693,-0.009,negligible,False,False,0.529888551296854,False
+Facebook,Instagram,5.0187,4.9887,-0.03,-0.598,2.2192,0.026474390862375075,-0.0172,negligible,True,False,0.3219792259949892,False
+Facebook,Website,5.0187,5.0142,-0.0045,-0.09,0.3366,0.7364045181482916,-0.0026,negligible,False,False,0.7890048408731695,False
+Facebook,YouTube,5.0187,4.9938,-0.0249,-0.497,1.8495,0.06439584519899784,-0.0144,negligible,False,False,0.3219792259949892,False
+Google Ads,Instagram,5.0031,4.9887,-0.0144,-0.289,1.0745,0.2826072273583221,-0.0083,negligible,False,False,0.529888551296854,False
+Google Ads,Website,5.0031,5.0142,0.011,0.22,-0.8239,0.4100226417402577,0.0064,negligible,False,False,0.6833710695670963,False
+Google Ads,YouTube,5.0031,4.9938,-0.0094,-0.188,0.7002,0.48382474489495286,-0.0054,negligible,False,False,0.7257371173424293,False
+Instagram,Website,4.9887,5.0142,0.0255,0.51,-1.8987,0.05760978466882783,0.0147,negligible,False,False,0.3219792259949892,False
+Instagram,YouTube,4.9887,4.9938,0.005,0.101,-0.3758,0.7070826030303,0.0029,negligible,False,False,0.7890048408731695,False
+Website,YouTube,5.0142,4.9938,-0.0204,-0.407,1.5254,0.12717018640042246,-0.0118,negligible,False,False,0.3815105592012674,False
